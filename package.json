@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "lucide": "^0.468.0",
+    "three": "^0.180.0"
+  },
+  "scripts": {
+    "build": "vite build --base=./ && node package-site.mjs",
+    "dev": "vite",
+    "test": "node check.mjs"
+  },
+  "type": "module",
+  "name": "gdut-3d",
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "vite": "^6.4.6"
+  }
+}

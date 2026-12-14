@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b5253d'/%3E%3Cpath fill='white' d='M4 13L16 6L28 13V16H4ZM7 18H11V24H7ZM14 18H18V24H14ZM21 18H25V24H21Z'/%3E%3C/svg%3E"
+    />
+    <title>广工三维校园 · 广东工业大学大学城校区</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="world" aria-label="大学城校区三维示意模型"></canvas>
+    <div id="pins"></div>
+    <header>
+      <div class="panel brand">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="#b72b3f">
+          <path
+            d="M2 12 20 3 38 12 38 17 20 8 2 17ZM4 19 18 12V37L13 34V20L9 22V32L4 29ZM22 12 36 19V29L22 37ZM27 20V29L31 27V22Z"
+            fill-rule="evenodd"
+          />
+        </svg>
+        <div>
+          <strong>广东工业大学</strong><small>大学城校区 · 三维校园</small>
+        </div>
+      </div>
+      <div class="panel search">
+        <i data-lucide="search"></i
+        ><input
+          type="search"
+          placeholder="搜索校园地点"
+          aria-label="搜索校园地点"
+        />
+        <div class="panel" id="results" hidden></div>
+      </div>
+    </header>
+    <aside>
+      <button class="panel" id="north" aria-label="恢复正北">
+        <b>N</b><span></span>
+      </button>
+      <div class="panel">
+        <button id="labels" aria-label="地标" aria-pressed="true">
+          <i data-lucide="map-pin"></i></button
+        ><button id="home" aria-label="复位视角">
+          <i data-lucide="focus"></i></button
+        ><button id="full" aria-label="切换全屏">
+          <i data-lucide="maximize"></i>
+        </button>
+      </div>
+      <div class="panel">
+        <button id="plus" aria-label="放大"><i data-lucide="plus"></i></button
+        ><button id="minus" aria-label="缩小">
+          <i data-lucide="minus"></i>
+        </button>
+      </div>
+    </aside>
+    <button id="mini" class="panel" aria-label="展开校园地图">
+      <canvas></canvas><span><i data-lucide="expand"></i></span>
+    </button>
+    <nav class="panel">
+      <button aria-pressed="true"><i data-lucide="scan"></i>校园全景</button
+      ><button><i data-lucide="landmark"></i>教学区</button
+      ><button><i data-lucide="volleyball"></i>运动区</button
+      ><button><i data-lucide="building-2"></i>生活区</button
+      ><button><i data-lucide="play"></i>自动漫游</button>
+    </nav>
+    <footer>
+      非官方示意模型 ·
+      <a
+        href="https://www.gdut.edu.cn/info/1899/9554.htm"
+        target="_blank"
+        rel="noopener"
+        >校方平面图 ↗</a
+      >
+    </footer>
+    <div id="loading">正在搭建广工校园…</div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
